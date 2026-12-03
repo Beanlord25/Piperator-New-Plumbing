@@ -37,9 +37,9 @@ from bpy.props import (
     # FloatVectorProperty,
 )
 
-import helpers.generationgraph as gg
-import helpers.genutils as gu
-import helpers.mathhelp as mh
+from .helpers import generationgraph as gg
+from .helpers import genutils as gu
+from .helpers import mathhelp as mh
 import importlib
 import sys
 import os
