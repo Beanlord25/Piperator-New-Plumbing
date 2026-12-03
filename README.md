@@ -1,10 +1,4 @@
----
-title: Piperator New Plumbing
-subtitle: Generative Pipe Modeling for Blender
-date: 2026-12-02
-tags: ["plugins", "blender", "pipes"]
-bigimg: [{src: "/piperator/scifi_rafinery.jpg", desc: "Science Fiction Raffinery"}]
----
+
 
 I did not do much other than try my best to fix the main issues from the original version. All credit should go to yeus/Thomas Rose Meschede. Go support his projects.
 
